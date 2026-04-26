@@ -1,6 +1,8 @@
-<!-- 🔥 ANIMATED TOP BANNER -->
+<!-- 🔥 TOP ANIMATED BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Santosh%20Kumar%20(Rajput%20Niku%20Singh)&fontSize=30&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://raw.githubusercontent.com/RajputNikuSingh/RajputNikuSingh/main/banner-top.gif" 
+       width="100%" 
+       style="border-radius: 10px;" />
 </p>
 
 <!-- 👋 HEADING -->
@@ -9,7 +11,7 @@
 
 <!-- ⚡ TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Front-End+Web+Developer;IT+Support+%26+Troubleshooting;Immediate+Joiner;Open+to+Relocate+PAN+India" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=Front-End+Web+Developer;IT+Support+%26+Troubleshooting;Immediate+Joiner;Open+to+Relocate+PAN+India" />
 </p>
 
 <!-- 👀 VISITOR COUNTER -->
@@ -150,7 +152,7 @@
 ## 💡 Quote
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Code.+Learn.+Improve.+Repeat." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=Code.+Learn.+Improve.+Repeat." />
 </p>
 
 <p align="center">
@@ -164,7 +166,10 @@
   <i>📍 Noida, UP | Open to Relocate PAN India</i>
 </p>
 
-<!-- 🔥 FOOTER ANIMATION -->
+
+<!-- 🔥 BOTTOM ANIMATED BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
+  <img src="https://raw.githubusercontent.com/RajputNikuSingh/RajputNikuSingh/main/banner-buttom.gif" 
+       width="100%" 
+       style="border-radius: 10px;" />
 </p>
