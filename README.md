@@ -73,6 +73,7 @@
 | Project | Description | Tech Used | Live Link |
 |---------|-------------|-----------|-----------|
 | 🌐 **Responsive Blog Website** | Fully responsive multi-category blog — independently built | HTML5, CSS3, Blogger | [Visit Site](https://rajputniku.blogspot.com) |
+| 🌐 **Portfolio Website** | Animated personal portfolio with particle effects, typing animation, scroll reveals | HTML5, CSS3, JS | [Visit Site](https://rajputnikusingh.github.io/portfolio-website/) |
 
 ---
 
@@ -101,7 +102,10 @@
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://rajputniku.blogspot.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Responsive Blog Website-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
+</a>
+  <a href="https://rajputnikusingh.github.io/portfolio-website/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio Website-FFC0CB?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
 <a href="https://x.com/RajputNikuSingh" target="_blank">
   <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white"/>
