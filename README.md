@@ -1,8 +1,20 @@
+<!-- 🔥 ANIMATED TOP BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Santosh%20Kumar%20(Rajput%20Niku%20Singh)&fontSize=30&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<!-- 👋 HEADING -->
 <h1 align="center">👋 Hi, I'm Santosh Kumar</h1>
 <h3 align="center">MCA Graduate | Web Developer | IT Support Specialist | Immediate Joiner</h3>
 
+<!-- ⚡ TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=MCA+Graduate+%7C+CGPA+7.95;Front-End+Web+Developer;IT+Support+%26+Troubleshooting;Immediate+Joiner+%7C+Open+to+Relocate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Front-End+Web+Developer;IT+Support+%26+Troubleshooting;Immediate+Joiner;Open+to+Relocate+PAN+India" />
+</p>
+
+<!-- 👀 VISITOR COUNTER -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RajputNikuSingh&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -14,66 +26,24 @@
 - 🔧 Strong in **IT Support, Hardware/Software Troubleshooting, Helpdesk**
 - 🌱 Currently learning **JavaScript** to grow as a Full-Stack Developer
 - 📍 Based in **Noida, UP** | Open to relocate anywhere in India
-- ⚡ **Immediate Joiner** — available to join from Day 1
+- ⚡ **Immediate Joiner** — available from Day 1
 
 ---
 
 ## 🛠️ Skills & Tools
 
-
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-
-
-
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-
-
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
-
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-
-
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-
-
-
-![Blogger](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)
-
-
-
-
-![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-
-
-
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-
-
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,windows" />
+</p>
 
 ---
 
-## 📂 My Projects
+## 🚀 My Projects
 
 | Project | Description | Tech Used | Live Link |
 |---------|-------------|-----------|-----------|
 | 🌐 **Responsive Blog Website** | Fully responsive multi-category blog — independently built | HTML5, CSS3, Blogger | [Visit Site](https://rajputniku.blogspot.com) |
-| 🌐 **Portfolio Website** | Animated personal portfolio with particle effects, typing animation, scroll reveals | HTML5, CSS3, JS | [Visit Site](https://rajputnikusingh.github.io/portfolio-website/) |
+| 💼 **Portfolio Website** | Animated portfolio with particle effects, typing animation, scroll reveals | HTML5, CSS3, JS | [Visit Site](https://rajputnikusingh.github.io/portfolio-website/) |
 
 ---
 
@@ -90,27 +60,84 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RajputNikuSingh&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajputNikuSingh&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RajputNikuSingh&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+---
+
+
+## 🏆 Achievements & Highlights
+
+<p align="center">
+
+<!-- 🔥 Trophy (FIXED VERSION) -->
+<img src="https://github-profile-trophy.vercel.app/?username=RajputNikuSingh&theme=radical&no-frame=true&margin-w=8&margin-h=8" />
+
+</p>
+
+---
+
+<p align="center">
+
+<!-- ⚡ Animated Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=RajputNikuSingh&show_icons=true&theme=radical&hide_border=true" width="48%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RajputNikuSingh&theme=radical&hide_border=true" width="48%" />
+
+</p>
+
+---
+
+<p align="center">
+
+<!-- 🚀 Contribution Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RajputNikuSingh&theme=react-dark&hide_border=true" width="95%"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<!-- 🧠 Skill Level Badges -->
+<img src="https://img.shields.io/badge/Web%20Development-Advanced-00F7FF?style=for-the-badge&logo=html5" />
+<img src="https://img.shields.io/badge/Problem%20Solving-Strong-blue?style=for-the-badge&logo=codeforces" />
+<img src="https://img.shields.io/badge/IT%20Support-Expert-green?style=for-the-badge&logo=windows" />
+
+</p>
+
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RajputNikuSingh&theme=tokyonight" />
+
+</p>
+
+---
+
+## 🐍 Contribution Snake Animation
+
+<p align="center">
+  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/rajputnikusingh" target="_blank">
+<p align="center">
+<a href="https://www.linkedin.com/in/rajputnikusingh">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://rajputniku.blogspot.com" target="_blank">
-  <img src="https://img.shields.io/badge/Responsive Blog Website-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
+<a href="https://rajputniku.blogspot.com">
+  <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white"/>
 </a>
-  <a href="https://rajputnikusingh.github.io/portfolio-website/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio Website-FFC0CB?style=for-the-badge&logo=blogger&logoColor=white"/>
+<a href="https://rajputnikusingh.github.io/portfolio-website/">
+  <img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
-<a href="https://x.com/RajputNikuSingh" target="_blank">
-  <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white"/>
+<a href="https://x.com/RajputNikuSingh">
+  <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
-<a href="https://linktr.ee/rajputnikusingh" target="_blank">
+<a href="https://linktr.ee/rajputnikusingh">
   <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white"/>
 </a>
 <a href="mailto:singh520santosh5@gmail.com">
@@ -120,7 +147,24 @@
 
 ---
 
+## 💡 Quote
+
 <p align="center">
-  <b>⚡ Immediate Joiner | Open for Web Developer, IT Support & Software Developer Roles</b><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Code.+Learn.+Improve.+Repeat." />
+</p>
+
+<p align="center">
+  <b>⚡ Code. Learn. Improve. Repeat.</b>
+</p>
+
+---
+
+<p align="center">
+  <b>🚀 Immediate Joiner | Open for Web Developer, IT Support & Software Roles</b><br/>
   <i>📍 Noida, UP | Open to Relocate PAN India</i>
+</p>
+
+<!-- 🔥 FOOTER ANIMATION -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
 </p>
